@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* Минимальная база, чтобы Tailwind работал предсказуемо */
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+}
